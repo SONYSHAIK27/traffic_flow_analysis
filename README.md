@@ -99,7 +99,13 @@ Edit `config.py` to modify:
 
 ## 🎬 **Demo Video**
 
-**Demo Video Link**: [Google Drive - Traffic Analysis Demo](https://drive.google.com/file/d/YOUR_FILE_ID/view)
+**Demo Video Link**: [Google Drive - Traffic Analysis Demo](https://drive.google.com/file/d/1SXFprIDv-Fczi-M2sxOFGQ1wbw9mPTZX/view?usp=sharing)
+
+The demo video showcases:
+- Real-time vehicle detection and tracking
+- Multi-lane analysis with visual overlays
+- Live statistics and progress indicators
+- System performance and accuracy
 
 The demo video showcases:
 - Real-time vehicle detection and tracking
